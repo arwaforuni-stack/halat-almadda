@@ -26,16 +26,15 @@
 </header>
 
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <p class="eyebrow">العلوم، الصف الثاني، الدرس <span dir="ltr">5-2</span></p>
-      <h1>تغيّر حالة المادة</h1>
-      <p class="lead">كل ما استعملناه في الدرس تجده هنا. شاهد الفيديوهات، والعب، وتجوّل في الصور، ثم شارك صفّك ما رأيته في بيتك.</p>
-    </div>
-    <div class="hero-pics">
-      <figure class="pic hot"><img src="img/tea.jpg" alt="كوب شاي ساخن يتصاعد منه البخار"><figcaption>بالتسخين</figcaption></figure>
-      <figure class="pic cold"><img src="img/ice.jpg" alt="قالب مكعبات ثلج متجمدة"><figcaption>بالتبريد</figcaption></figure>
-    </div>
+  <picture>
+    <source type="image/webp" srcset="img/banner-900.webp 900w, img/banner-1800.webp 1800w" sizes="100vw">
+    <img class="banner" src="img/banner-1800.jpg" srcset="img/banner-900.jpg 900w, img/banner-1800.jpg 1800w" sizes="100vw" width="1800" height="620" alt="رسم بالألوان المائية: على اليسار عصير بارد ومكعبات ثلج ومثلجات، وعلى اليمين شاي ساخن وشوكولاتة تذوب تحت الشمس">
+  </picture>
+  <div class="hero-text">
+    <p class="eyebrow">العلوم، الصف الثاني، الدرس <span dir="ltr">5-2</span></p>
+    <h1>تغيّر حالة المادة</h1>
+    <p class="lead">كل ما استعملناه في الدرس تجده هنا.</p>
+    <p class="keys"><span class="k-hot">التسخين</span><span class="k-cold">التبريد</span></p>
   </div>
 </section>
 
@@ -46,14 +45,14 @@
     <p class="sub">المادة تتغيّر من حالة إلى أخرى إذا سخّناها أو برّدناها.</p>
     <div class="changes">
       <div class="group hot">
-        <h3>بالتسخين</h3>
+        <h3>التسخين</h3>
         <dl>
           <div><dt>الانصهار</dt><dd>الصلب يصير سائلاً، مثل الآيس كريم تحت الشمس.</dd></div>
           <div><dt>التبخّر</dt><dd>السائل يصير غازاً، مثل بخار الشاي الساخن.</dd></div>
         </dl>
       </div>
       <div class="group cold">
-        <h3>بالتبريد</h3>
+        <h3>التبريد</h3>
         <dl>
           <div><dt>التجمّد</dt><dd>السائل يصير صلباً، مثل الماء في قالب الثلج.</dd></div>
           <div><dt>التكثّف</dt><dd>الغاز يصير سائلاً، مثل القطرات على علبة العصير الباردة.</dd></div>
