@@ -95,3 +95,5 @@ dd{margin:0;color:#353b42}
 .thumb.type.hot{background:var(--hot-bg);color:var(--hot)}
 .thumb.type.cold{background:var(--cold-bg);color:var(--cold)}
 .thumb.type.neutral{background:#efebe2;color:var(--ink)}
+.hero-pics{max-width:380px;width:100%;justify-self:center}
+@media (max-width:620px){.hero-pics{max-width:300px}}
