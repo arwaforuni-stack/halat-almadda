@@ -97,3 +97,7 @@ dd{margin:0;color:#353b42}
 .thumb.type.neutral{background:#efebe2;color:var(--ink)}
 .hero-pics{max-width:380px;width:100%;justify-self:center}
 @media (max-width:620px){.hero-pics{max-width:300px}}
+.top{background:#17305c;border-bottom:0}
+.top .brand,.top nav a{color:#fff}
+.top nav a:hover{border-bottom-color:#fff}
+.top nav a:focus-visible{outline:2px solid #fff;outline-offset:3px}
