@@ -5,11 +5,11 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:#fff;color:var(--ink);font-family:"Tajawal",Tahoma,Arial,sans-serif;font-size:19px;line-height:1.75;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#FBF6EC;color:var(--ink);font-family:"Tajawal",Tahoma,Arial,sans-serif;font-size:19px;line-height:1.75;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
-.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.96);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
 .brand{font-weight:800;font-size:20px}
 nav{display:flex;gap:22px;overflow-x:auto}
